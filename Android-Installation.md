@@ -1,4 +1,4 @@
-1. Before following these steps, ensure you have already completed the instructions found [here](https://github.com/TimmyRB/flutter_snapkit/wiki/Installation-Overview)
+1. Before following these steps, ensure you have already completed the instructions found [here](https://github.com/TimmyRB/snapkit/wiki/Installation-Overview)
 
 2. Edit the `build.gradle` in `android` by adding the snap-kit repository to this block:
 
