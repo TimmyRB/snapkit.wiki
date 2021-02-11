@@ -1,5 +1,5 @@
 1. Download the repository from the `master` branch as a ZIP, extract the example folder and place it where ever you like.
-1. Follow the first 3 steps [here](https://github.com/TimmyRB/flutter_snapkit/wiki/Installation-Overview) then return back to this page
+1. Follow the first 3 steps [here](https://github.com/TimmyRB/snapkit/wiki/Installation-Overview) then return back to this page
 1. In the project's `pubsec.yaml` make sure to delete the following
 ```yaml
 snapkit:
