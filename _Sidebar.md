@@ -1,9 +1,9 @@
-[Installation - Start Here](https://github.com/TimmyRB/flutter_snapkit/wiki/Installation-Overview)
-* [Android](https://github.com/TimmyRB/flutter_snapkit/wiki/Android-Installation)
-* [iOS](https://github.com/TimmyRB/flutter_snapkit/wiki/iOS-Installation)
+[Installation - Start Here](https://github.com/TimmyRB/snapkit/wiki/Installation-Overview)
+* [Android](https://github.com/TimmyRB/snapkit/wiki/Android-Installation)
+* [iOS](https://github.com/TimmyRB/snapkit/wiki/iOS-Installation)
 
 Getting Started
-* [Using the Example Project](https://github.com/TimmyRB/flutter_snapkit/wiki/Example-Project)
+* [Using the Example Project](https://github.com/TimmyRB/snapkit/wiki/Example-Project)
 
 [Documentation](https://pub.dev/documentation/snapkit/latest/snapkit/snapkit-library.html)
 * Classes
