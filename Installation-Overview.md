@@ -12,8 +12,8 @@ dependencies:
 ![SnapKit Redirect URL Instructions](https://i.imgur.com/8eLtrDH.png)
 
 * Follow these instructions to get SnapKit working with Flutter on iOS & Android:
-    * [Android Installation](https://github.com/TimmyRB/flutter_snapkit/wiki/Android-Installation)
-    * [iOS Installation](https://github.com/TimmyRB/flutter_snapkit/wiki/iOS-Installation)
+    * [Android Installation](https://github.com/TimmyRB/snapkit/wiki/Android-Installation)
+    * [iOS Installation](https://github.com/TimmyRB/snapkit/wiki/iOS-Installation)
 
 * Or start your new project using the included example project by following these simple steps:
-    * [using the Example Project](https://github.com/TimmyRB/flutter_snapkit/wiki/Example-Project)
+    * [using the Example Project](https://github.com/TimmyRB/snapkit/wiki/Example-Project)
