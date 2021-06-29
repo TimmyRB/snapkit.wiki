@@ -7,8 +7,9 @@ Getting Started
 
 [Documentation](https://pub.dev/documentation/snapkit/latest/snapkit/snapkit-library.html)
 * Classes
-    * [SnapKitPlugin](https://pub.dev/documentation/snapkit/latest/snapkit/SnapKitPlugin-class.html)
+    * [Snapkit](https://pub.dev/documentation/snapkit/latest/snapkit/Snapkit-class.html)
     * [SnapchatUser](https://pub.dev/documentation/snapkit/latest/snapkit/SnapchatUser-class.html)
     * [SnapchatSticker](https://pub.dev/documentation/snapkit/latest/snapkit/SnapchatSticker-class.html)
+    * [SnapchatAuthStateListener](https://pub.dev/documentation/snapkit/latest/snapkit/SnapchatAuthStateListener-class.html)
 * Enums
     * [SnapMediaType](https://pub.dev/documentation/snapkit/latest/snapkit/SnapMediaType-class.html)
