@@ -12,4 +12,4 @@ Getting Started
     * [SnapchatSticker](https://pub.dev/documentation/snapkit/latest/snapkit/SnapchatSticker-class.html)
     * [SnapchatAuthStateListener](https://pub.dev/documentation/snapkit/latest/snapkit/SnapchatAuthStateListener-class.html)
 * Enums
-    * [SnapMediaType](https://pub.dev/documentation/snapkit/latest/snapkit/SnapMediaType-class.html)
+    * [SnapchatMediaType](https://pub.dev/documentation/snapkit/latest/snapkit/SnapchatMediaType-class.html)
