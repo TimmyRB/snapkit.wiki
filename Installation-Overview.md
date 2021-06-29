@@ -2,7 +2,7 @@
 
 ```yaml
 dependencies:
-  snapkit: ^0.02
+  snapkit: ^1.0.0
   ...
 ```
 
