@@ -6,6 +6,7 @@ Getting Started
 * [Using the Example Project](https://github.com/TimmyRB/snapkit/wiki/Example-Project)
 
 [Documentation](https://pub.dev/documentation/snapkit/latest/snapkit/snapkit-library.html)
+<!--
 * Classes
     * [Snapkit](https://pub.dev/documentation/snapkit/latest/snapkit/Snapkit-class.html)
     * [SnapchatUser](https://pub.dev/documentation/snapkit/latest/snapkit/SnapchatUser-class.html)
@@ -13,3 +14,4 @@ Getting Started
     * [SnapchatAuthStateListener](https://pub.dev/documentation/snapkit/latest/snapkit/SnapchatAuthStateListener-class.html)
 * Enums
     * [SnapchatMediaType](https://pub.dev/documentation/snapkit/latest/snapkit/SnapchatMediaType-class.html)
+-->
