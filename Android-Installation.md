@@ -16,8 +16,6 @@ allprojects {
 
 3. Edit the `build.gradle` in `android/app` by adding this to the *dependencies* block
 
-    * You don't need to add the kits you aren't planning on using but always have `com.snapchat.kit.sdk:core` & `com.snapchat.kit.sdk:login`
-
 ```groovy
 dependencies {
     ...
