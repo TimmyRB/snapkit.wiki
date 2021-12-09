@@ -85,6 +85,9 @@ dependencies {
         <package android:name="com.snapchat.android" />
     </queries>
 
+    <!-- Required for app to run -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+
 </manifest>
 ```
 
